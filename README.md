@@ -178,6 +178,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Dynaboard](https://dynaboard.com) - Build production-ready low-code web apps in 60 seconds using AI.
 * [Figment.so](https://figment.so/) - Publish Figma designs as websites through a Figma plugin.
 * [Heyflow](https://heyflow.app/) - Build interactive flows.
+* [Genaya Websites](https://www.genaya.com/products/websites) - AI website builder for service businesses: describe the business and get a site wired to its services, booking page and lead forms. Part of Genaya. Paid, with a 14-day free trial.
 * [Glide](https://www.glideapps.com/) - Create an app from a Google Sheet in five minutes, for free.
 * [Growform](https://www.growform.co/) - The Multi Step Form Builder that Gets You More Leads.
 * [FlutterFlow](https://www.flutterflow.io) - Build applications faster than ever.
