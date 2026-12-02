@@ -158,6 +158,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [RootCX](https://rootcx.com/) - One place for every internal app and AI agent. Shared database, SSO, RBAC, audit logs, and integrations.
 * [Rows](https://rows.com/) - The spreadsheet with superpowers.
 * [Supabase](https://supabase.com/) - The Open SourceFirebase Alternative.
+* [Ulabase](https://ulabase.com/) - Managed MongoDB backend with a console for collections and permissions, user sign-up and login, files, and REST, GraphQL and MCP APIs.
 
 ## Visual programming
 
