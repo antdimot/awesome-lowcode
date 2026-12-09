@@ -76,6 +76,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Camunda](https://camunda.com/) - Automate Any Process, Anywhere.
 * [Data Fetcher for Airtable](https://datafetcher.com/) - Connect Airtable to any API using the Data Fetcher app.
 * [Duvo](https://www.duvo.ai) - Execution platform for grocery and retail operations; runs operational work across existing systems (SAP, TMS, portals) with human approvals.
+* [Fudaut n8n Workflow Check](https://www.fudaut.com/en/n8n-check) - Free 100% client-side, zero-upload browser checker for exported n8n workflow JSON files. Detects removed n8n 3.0 nodes, retiring Q1 2027 OpenAI and Anthropic models, missing retry or error handling, unprotected webhooks and plaintext credentials locally in under 50 ms.
 * [Make](https://www.make.com) - Make lets you design, build, and automate anything from tasks and workflows to apps and systems.
 * [Note API Connector](https://noteapiconnector.com/) - Import and sync any API into Notion with a few clicks.
 * [OneSimpleAPI](https://onesimpleapi.com/) - A toolbox with all the things you need to get your no-code project to success: PDF generation, Currency Exchange, QR codes, Screenshots, and more.
