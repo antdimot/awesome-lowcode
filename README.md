@@ -67,6 +67,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 
 ## Automation
 
+* [AllRatesToday n8n node](https://www.npmjs.com/package/n8n-nodes-allratestoday) - Community node for n8n that adds official central bank exchange rates and currency conversion to a workflow.
 * [Appian](https://www.appian.com/) - Discover the power of low-code automation.
 * [Automate.io](https://automate.io) - Connect your cloud apps.
 * [Axiom](https://axiom.ai/) - Browser automation. Quickly, without code.
