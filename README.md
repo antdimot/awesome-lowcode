@@ -95,6 +95,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X, and more. Integrates with Zapier, Make, and n8n, and has an MCP server. Free plan available.
 * [Agentic Workflow (AWFlow)](https://awflow.io) - AI-powered browser extension to automate web tasks, extract data, and run workflows directly in your browser.
 * [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
+* [Bookpane for Google Forms](https://addons.greatwork.company/forms-appointments) - Let people book appointments in your Google Form. Times come from your open hours and calendar, and bookings land on your calendar. 14-day trial, then $59 a year or $9.99 a month, shown up front.
 
 ## Educational
 
