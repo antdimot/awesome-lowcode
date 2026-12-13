@@ -162,6 +162,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [RootCX](https://rootcx.com/) - One place for every internal app and AI agent. Shared database, SSO, RBAC, audit logs, and integrations.
 * [Rows](https://rows.com/) - The spreadsheet with superpowers.
 * [Supabase](https://supabase.com/) - The Open SourceFirebase Alternative.
+* [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 25.9M+ structured CSV datasets across 182+ families and 56 native languages via REST API and MCP.
 
 ## Visual programming
 
