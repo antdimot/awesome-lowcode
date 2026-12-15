@@ -95,6 +95,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X, and more. Integrates with Zapier, Make, and n8n, and has an MCP server. Free plan available.
 * [Agentic Workflow (AWFlow)](https://awflow.io) - AI-powered browser extension to automate web tasks, extract data, and run workflows directly in your browser.
 * [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
+* [Fillferry for Google Sheets](https://addons.greatwork.company/sheets-pdf-fill) - Fill a PDF form once per row of your Google Sheet: checkboxes, dropdowns, dates and all. Saved to Drive with links back in the sheet. No 20-row cap. Free trial: 50 PDFs, then $40/month or $199/year.
 
 ## Educational
 
