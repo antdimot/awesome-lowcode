@@ -46,6 +46,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Landing AI](https://landing.ai/) - Building computer vision systems in minutes via natural prompting interactions.
 * [Layerwise](https://layerwise.app) - Desktop app for building, previewing, and publishing full-stack web apps with AI, with local source files and built-in database, authentication, and hosting.
 * [LLMGraph](https://llmgraph.ai) - Low/no-code visual builder for LLM workflows: build RAG chatbots and AI agents on a drag-and-drop canvas, then deploy in one click to a REST API and chat widget.
+* [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform for creators and teams, with an API and SDKs for developers.
 * [Midjourney](https://www.midjourney.com) - It is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 * [Noogata](https://noogata.com/) - AI platform gives companies the impact of data science without the burden of development or the limitations of out-of-the-box solutions.
 * [Pinegen AI](https://www.pinegen.ai/) - Generate, fix, and backtest compiler-validated Pine Script v6 strategies for TradingView using AI. Free to start, no coding needed.
