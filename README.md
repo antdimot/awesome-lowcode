@@ -141,6 +141,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [thirds.ai](https://thirds.ai/) - Make branded images and PDFs from editable templates in a studio, AI assistant, or API.
 * [Klaviyo](https://www.klaviyo.com/) - Ecommerce marketing automation platform.
 * [Datawave](https://datawave.app) - Startup Marketing Platform
+* [SpokesX](https://www.spokesx.com) - No-code AI video creation and marketing workspace with reusable AIGC spokesperson actors, brand spaces, prompt-based video and image generation, and free browser pre-production calculators. Paid plans from $35/month (annual) or $49/month; /tools calculators are free.
 * [PageStrike](https://pagestrike.com) - AI landing page builder for marketing campaigns. Generates copy, photos, and lead capture form in 2 minutes. Native COD, 0% commission, 10+ languages including Arabic RTL.
 * [Place Card Maker](https://placecard.us) - A fast, easy and free printable place card maker,Design beautiful place cards in minutes with our free, user-friendly maker. Choose from 100+ customizable place cards templates, including options for meal choices. Perfect for weddings, holidays, and special events. Compatible with Microsoft Word for easy editing and printing.  No coding required
 * [Stripo](https://stripo.email) - No-code email design platform with 1,690+ templates and export to 90+ ESPs.
