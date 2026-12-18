@@ -24,6 +24,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 
 ## AI
 
+* [A7s Builder](https://github.com/A7s-AI/a7s-builder) - Wish-driven, agent-native full-stack AI app builder and SaaS starter for Cloudflare Workers, D1, R2, and Containers (TanStack Start, 3 payment gateways, 8 languages, and built-in A7s Analytics integration). Self-hostable, open source (MIT).
 * [Accern](https://accern.com) - Accelerate AI Workflows for Financial Services.
 * [AI Builder](https://flow.microsoft.com/en-us/ai-builder/) - Bring intelligent automation to your business processes with AI that’s easy to train and configure in Power Automate.
 * [Alteryx](https://www.alteryx.com/products/alteryx-platform/machine-learning) - Scale data science across your business with automated machine learning (AutoML).
