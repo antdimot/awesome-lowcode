@@ -95,6 +95,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X, and more. Integrates with Zapier, Make, and n8n, and has an MCP server. Free plan available.
 * [Agentic Workflow (AWFlow)](https://awflow.io) - AI-powered browser extension to automate web tasks, extract data, and run workflows directly in your browser.
 * [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
+* [Zonewell for HighLevel](https://hl.greatwork.company/zonewell) - Zonewell puts your CRM on a map: every contact with an address becomes a pin, deals are colored by stage, and you can draw radius or custom service areas to count, export or tag contacts.
 
 ## Educational
 
