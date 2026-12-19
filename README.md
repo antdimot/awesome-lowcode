@@ -67,6 +67,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Turbofy](https://turbofy.com) - AI app builder for business apps such as internal tools and client portals. Describe the app in plain language and Turbofy builds it. Hosting in 12 regions worldwide, including Frankfurt.
 * [Vertex-AI](https://cloud.google.com/vertex-ai) - Build, deploy, and scale machine learning (ML) models faster, with fully managed ML tools for any use case.
 * [VibeKit.bot](https://vibekit.bot) - Build, host, and keep improving an app entirely from your phone. Each app gets a persistent AI coding agent that ships to a live domain, with BYOK for Claude/OpenAI or pay-as-you-go — driven from your phone or CLI.
+* [Viberglass](https://viberglass.io) - Open-source, self-hosted internal tool builder where coding agents write the apps and Viberglass runs them, with sign-in, backups, previews with a copy of live data, and rollback.
 * [VNovels](https://vnovels.com) - A browser-based visual novel maker and platform: build branching, choice-based stories in a visual graph and scene editor with an AI story assistant, generate art, music and SFX with AI, and publish playable visual novels. No coding required.
 * [Voiceflow](https://www.voiceflow.com/) - Build, launch, and scale advanced AI agents for support, lead generation, and beyond.
 * [Wishbar](https://wishbar.app) - Mac menu bar app: type what you want in plain English or your own language, and your own AI (ChatGPT through Codex, or Claude) builds it as a live widget. Paid, with a free 7-day trial.
