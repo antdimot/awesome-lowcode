@@ -97,6 +97,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Agentic Workflow (AWFlow)](https://awflow.io) - AI-powered browser extension to automate web tasks, extract data, and run workflows directly in your browser.
 * [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
 * [looot](https://looot.ai) - Pay-per-call business data API for AI agents and automations: email and phone lookup, company enrichment, SERP and web scraping. Has an MCP server, REST API and an n8n node.
+* [Form Bugle for Google Forms](https://addons.greatwork.company/forms-chat-alerts) - Post Google Forms responses to Slack, Discord, Teams, Google Chat, Telegram or any webhook, and route each one by its answers. Free trial of 100 responses or 14 days, then $39 a year or $3.99 a month.
 
 ## Educational
 
