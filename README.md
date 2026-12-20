@@ -47,6 +47,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
 * [Jasper](https://www.jasper.ai/) - Artificial intelligence makes it fast & easy to create content for your blog, social media, website, and more!
 * [kdpbook.io](https://kdpbook.io/?utm_source=awesome-lowcode&utm_medium=github) - No-code AI book studio: describe a book in a chat and get it written, illustrated and typeset, with the Amazon KDP print PDF, full-wrap cover, Kindle eBook and listing sheet.
+* [Kliv](https://kliv.dev/) - AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in. Free plan available.
 * [Knime](https://www.knime.com/knime-analytics-platform) - Creating Data Science.
 * [Krut AI](https://krut.ai) - Turn a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain.
 * [Landing AI](https://landing.ai/) - Building computer vision systems in minutes via natural prompting interactions.
