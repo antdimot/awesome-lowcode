@@ -137,6 +137,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Kissflow](https://kissflow.com) - The full spectrum of work on one platform.
 * [Memberstack](https://www.memberstack.com/) - Authentication & payments for companies who love Webflow, Stripe, & React.
 * [n8n.io](https://n8n.io/) - Extendable workflow automation.
+* [n8nLens](https://n8nlens.qthink.ai) - Shows which nodes, expressions and connections changed between two n8n workflow exports.
 * [Node-RED](https://nodered.org/) - A programming tool for wiring together hardware devices, APIs and online services in new and interesting ways.
 * [Parabola](https://parabola.io/) - Hand off your routine data tasks by describing them in Parabola. Build once, reuse infinitely.
 * [Pipedream](https://pipedream.com/) - Connect APIs, remarkably fast with no code. And with code-level control when you need it.
