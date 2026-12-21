@@ -69,6 +69,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
 * [SaegMaker](https://aws.amazon.com/sagemaker/) - Machine learning for every data scientist and developer.
 * [Sas](https://www.sas.com/en_si/software/machine-learning-cloud.html) - On-demand programming access to machine learning algorithms in the cloud.
+* [Seele AI](https://www.seeles.ai/) - Create a 2D or 3D game from prompts, adjust its rules in chat and publish a playable web build.
 * [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Automatic model routing, or bring your own key from OpenAI, Anthropic or Google on Pro and up, and from OpenRouter and more on Business and up.
 * [Turbofy](https://turbofy.com) - AI app builder for business apps such as internal tools and client portals. Describe the app in plain language and Turbofy builds it. Hosting in 12 regions worldwide, including Frankfurt.
 * [Vertex-AI](https://cloud.google.com/vertex-ai) - Build, deploy, and scale machine learning (ML) models faster, with fully managed ML tools for any use case.
