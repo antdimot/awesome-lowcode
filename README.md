@@ -180,6 +180,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Retool](https://retool.com/) - Retool cuts the time it takes to build internal tools in half so you can focus on your customers.
 * [RootCX](https://rootcx.com/) - One place for every internal app and AI agent. Shared database, SSO, RBAC, audit logs, and integrations.
 * [Rows](https://rows.com/) - The spreadsheet with superpowers.
+* [Sajel](https://sajel.om/) - No-code work platform for building boards, records, views, forms, apps and automations, with English and Arabic interfaces.
 * [Supabase](https://supabase.com/) - The Open SourceFirebase Alternative.
 * [Teable](https://teable.ai/) - PostgreSQL-backed collaborative database with a spreadsheet interface, forms, multiple views, and a self-hosted community edition.
 
