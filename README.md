@@ -99,6 +99,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [OneSimpleAPI](https://onesimpleapi.com/) - A toolbox with all the things you need to get your no-code project to success: PDF generation, Currency Exchange, QR codes, Screenshots, and more.
 * [Overloop CLI](https://github.com/sortlist/overloop-cli) - AI-powered outbound engine. Source 450M+ contacts, launch email + LinkedIn campaigns, manage conversations. JSON output, agent-native.
 * [Orion](https://github.com/GoPlasmatic/Orion) - Declarative services runtime; build REST/Kafka services as JSON workflows without writing code.
+* [PDFMint](https://pdf.mintapis.com/n8n-html-to-pdf) - Turn HTML, Markdown or a URL into a PDF or image inside a workflow, and merge PDFs. Has a verified n8n node, a Make app and a REST API. Free plan with 10 documents a month.
 * [Phantombuster](https://phantombuster.com/) - Code free automations and data extraction.
 * [Endtest](https://endtest.io/) - AI-powered end-to-end testing without writing code.
 * [Reflect](https://reflect.run/) - Automated regression tests without a line of code.
