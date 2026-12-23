@@ -93,6 +93,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Data Fetcher for Airtable](https://datafetcher.com/) - Connect Airtable to any API using the Data Fetcher app.
 * [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
 * [Duvo](https://www.duvo.ai) - Execution platform for grocery and retail operations; runs operational work across existing systems (SAP, TMS, portals) with human approvals.
+* [Lodol](https://www.lodol.com) - Workflow automation you ask for in Slack, Microsoft Teams or an AI assistant like Claude: it builds the workflow, shows it to you, then runs it on a schedule or when something happens in another app.
 * [Make](https://www.make.com) - Make lets you design, build, and automate anything from tasks and workflows to apps and systems.
 * [Note API Connector](https://noteapiconnector.com/) - Import and sync any API into Notion with a few clicks.
 * [Nyria](https://nyria.io/use-cases/no-code-automated-trading) - Turns TradingView, Discord and Telegram alerts into orders in your own broker account, no code needed. Paper is free, live from $15 a month.
