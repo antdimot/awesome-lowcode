@@ -24,30 +24,41 @@ Everyone is welcome to submit their new Awesome low-code item.
 
 ## AI
 
+* [A7s Builder](https://github.com/A7s-AI/a7s-builder) - Wish-driven, agent-native full-stack AI app builder and SaaS starter for Cloudflare Workers, D1, R2, and Containers (TanStack Start, 3 payment gateways, 8 languages, and built-in A7s Analytics integration). Self-hostable, open source (MIT).
 * [Accern](https://accern.com) - Accelerate AI Workflows for Financial Services.
+* [Agentivity](https://www.agentivity.io/) - Build teams of AI agents and workflows without code, with a person approving where you choose.
 * [AI Builder](https://flow.microsoft.com/en-us/ai-builder/) - Bring intelligent automation to your business processes with AI that’s easy to train and configure in Power Automate.
 * [Alteryx](https://www.alteryx.com/products/alteryx-platform/machine-learning) - Scale data science across your business with automated machine learning (AutoML).
 * [AnveVoice](https://anvevoice.app) - AI voice agent for websites — embed a voice AI assistant with no code. One-line JS snippet, trains on your content, 50+ languages.
+* [AppWizzy](https://appwizzy.com/) - Build web apps from natural-language prompts with AI, a dedicated development VM, and Git integration.
 * [AutoGen](https://github.com/microsoft/autogen) - AutoGen is a framework that enables the development of LLM applications using multiple agents that can converse with each other to solve tasks.
+* [Blink.new](https://blink.new) - AI app builder that turns prompts into full-stack web apps and native iOS/Android apps, with built-in database, auth, storage and hosting. Free plan available.
 * [Cliprun](https://cliprun.com/) - Create and schedule AI-generated Python scripts with one click.
 * [Dataiku](https://www.dataiku.com/product/key-capabilities/machine-learning) - Build advanced machine learning models using the latest techniques.
 * [Erupt](https://github.com/erupts/erupt) - Annotation-driven Java/Spring Boot admin framework and AI harness. One annotated JPA entity becomes a full admin page with RBAC, Excel import/export and OpenAPI; ships 50+ LLM providers, MCP-native tools and A2A agents configurable from the admin UI. Self-hostable, open source (Java, Apache-2.0).
 * [EveryApp](https://everyapp.pro/app-builder) - No-code AI app builder: describe an app in plain words and get your own private app at its own web address, for you and the people you invite. Free plan available.
+* [FluxNative](https://fluxnative.app) - AI app builder that turns a description, screenshots or Figma screens into a React Native app you own, builds signed iOS and Android apps in the cloud without a Mac, and uploads them to TestFlight and Google Play.
 * [FlyonUI MCP](https://flyonui.com/mcp) - Integrate FlyonUI MCP - Tailwind AI Builder directly into your IDE and craft stunning Tailwind CSS Components, Blocks and Pages inspired by FlyonUI.
 * [Forge](https://forge-web.rebaselabs.online/) - AI-powered full-stack app creator. BYOK (bring your own API key) with Anthropic, OpenAI, or Google AI. Multi-stage pipeline generates SSR-first Next.js applications.
 * [DataRobot](https://www.datarobot.com/platform/visual-ai/) - DataRobot Automated Machine Learning with Visual AI.
+* [Ginta](https://ginta.app/) - AI website builder for small businesses: describe the business and get a live website with contact forms, bookings, an online shop and a blog. Also works from Claude or ChatGPT through a remote MCP server. Free plan; custom domains on paid plans.
 * [Gravity-AI](https://www.gravity-ai.com/) - The fastest & most secure way to solve business problems with A.I.
+* [Greta](https://greta.sh/) - AI app builder: describe a web app in chat and Greta generates the UI, backend and database, deploys it, and applies later changes by conversation.
 * [h2o](https://www.h2o.ai/) - Get free, hands-on experience with the H2O AI Hybrid Cloud.
 * [Heym](https://github.com/heymrun/heym) - Self-hosted low-code platform for building and observing AI workflows with agents, RAG, MCP, and human approval steps.
 * [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
 * [Jasper](https://www.jasper.ai/) - Artificial intelligence makes it fast & easy to create content for your blog, social media, website, and more!
 * [kdpbook.io](https://kdpbook.io/?utm_source=awesome-lowcode&utm_medium=github) - No-code AI book studio: describe a book in a chat and get it written, illustrated and typeset, with the Amazon KDP print PDF, full-wrap cover, Kindle eBook and listing sheet.
+* [Kliv](https://kliv.dev/) - AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in. Free plan available.
 * [Knime](https://www.knime.com/knime-analytics-platform) - Creating Data Science.
+* [Krut AI](https://krut.ai) - Turn a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain.
 * [Landing AI](https://landing.ai/) - Building computer vision systems in minutes via natural prompting interactions.
 * [Layerwise](https://layerwise.app) - Desktop app for building, previewing, and publishing full-stack web apps with AI, with local source files and built-in database, authentication, and hosting.
 * [LLMGraph](https://llmgraph.ai) - Low/no-code visual builder for LLM workflows: build RAG chatbots and AI agents on a drag-and-drop canvas, then deploy in one click to a REST API and chat widget.
 * [Midjourney](https://www.midjourney.com) - It is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
+* [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs covering phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 * [Noogata](https://noogata.com/) - AI platform gives companies the impact of data science without the burden of development or the limitations of out-of-the-box solutions.
+* [PeerMake](https://peermake.app) - Builds, tests in a real browser and hosts web apps from a plain description or a coding agent connected over MCP, with a private SQL database per app.
 * [Pinegen AI](https://www.pinegen.ai/) - Generate, fix, and backtest compiler-validated Pine Script v6 strategies for TradingView using AI. Free to start, no coding needed.
 * [Pineify](https://pineify.app) - AI-assisted visual editor for building TradingView indicators, strategies, and screeners and exporting Pine Script v6 without manual coding.
 * [Playcode](https://playcode.io/ai-website-builder) - AI website and app builder that creates and hosts web apps from text prompts.
@@ -60,17 +71,21 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
 * [SaegMaker](https://aws.amazon.com/sagemaker/) - Machine learning for every data scientist and developer.
 * [Sas](https://www.sas.com/en_si/software/machine-learning-cloud.html) - On-demand programming access to machine learning algorithms in the cloud.
-* [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Multi-model AI platform with GPT, Claude, and Gemini support.
+* [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Automatic model routing, or bring your own key from OpenAI, Anthropic or Google on Pro and up, and from OpenRouter and more on Business and up.
 * [TulipFarm](https://tulipfarm.ai) - Describe business operations in chat and AI agents build and run the data tables, knowledge, and workflows, with approval for the steps you choose. Open source (AGPL-3.0), self-hostable or hosted.
+* [Turbofy](https://turbofy.com) - AI app builder for business apps such as internal tools and client portals. Describe the app in plain language and Turbofy builds it. Hosting in 12 regions worldwide, including Frankfurt.
 * [Vertex-AI](https://cloud.google.com/vertex-ai) - Build, deploy, and scale machine learning (ML) models faster, with fully managed ML tools for any use case.
 * [VibeKit.bot](https://vibekit.bot) - Build, host, and keep improving an app entirely from your phone. Each app gets a persistent AI coding agent that ships to a live domain, with BYOK for Claude/OpenAI or pay-as-you-go — driven from your phone or CLI.
+* [Viberglass](https://viberglass.io) - Open-source, self-hosted internal tool builder where coding agents write the apps and Viberglass runs them, with sign-in, backups, previews with a copy of live data, and rollback.
 * [VNovels](https://vnovels.com) - A browser-based visual novel maker and platform: build branching, choice-based stories in a visual graph and scene editor with an AI story assistant, generate art, music and SFX with AI, and publish playable visual novels. No coding required.
 * [Voiceflow](https://www.voiceflow.com/) - Build, launch, and scale advanced AI agents for support, lead generation, and beyond.
+* [Wishbar](https://wishbar.app) - Mac menu bar app: type what you want in plain English or your own language, and your own AI (ChatGPT through Codex, or Claude) builds it as a live widget. Paid, with a free 7-day trial.
 * [Xenition](https://xenition.com) - AI workspace that turns a chat prompt into full-stack apps, documents, slides, spreadsheets and images across 23 editing surfaces, with shared memory and a common asset library. Free tier available.
 * [Oinone](https://github.com/oinone/oinone-pamirs) - AI-native, 100% metadata/model-driven low-code framework where AI and developers share one metadata model. Built for complex enterprise scenarios, self-hostable. Open source (Java+TS, AGPL-3.0).
 
 ## Automation
 
+* [airtable-to-google-sheets](https://github.com/viewcourier/airtable-to-google-sheets) - Google Apps Script that syncs an Airtable table or view into a Google Sheet on an hourly or daily schedule. Free, open source (MIT).
 * [Appian](https://www.appian.com/) - Discover the power of low-code automation.
 * [Automate.io](https://automate.io) - Connect your cloud apps.
 * [Axiom](https://axiom.ai/) - Browser automation. Quickly, without code.
@@ -81,12 +96,15 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Data Fetcher for Airtable](https://datafetcher.com/) - Connect Airtable to any API using the Data Fetcher app.
 * [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
 * [Duvo](https://www.duvo.ai) - Execution platform for grocery and retail operations; runs operational work across existing systems (SAP, TMS, portals) with human approvals.
+* [Lodol](https://www.lodol.com) - Workflow automation you ask for in Slack, Microsoft Teams or an AI assistant like Claude: it builds the workflow, shows it to you, then runs it on a schedule or when something happens in another app.
 * [Make](https://www.make.com) - Make lets you design, build, and automate anything from tasks and workflows to apps and systems.
 * [Note API Connector](https://noteapiconnector.com/) - Import and sync any API into Notion with a few clicks.
+* [Nyria](https://nyria.io/use-cases/no-code-automated-trading) - Turns TradingView, Discord and Telegram alerts into orders in your own broker account, no code needed. Paper is free, live from $15 a month.
 * [OneSimpleAPI](https://onesimpleapi.com/) - A toolbox with all the things you need to get your no-code project to success: PDF generation, Currency Exchange, QR codes, Screenshots, and more.
 * [Overloop CLI](https://github.com/sortlist/overloop-cli) - AI-powered outbound engine. Source 450M+ contacts, launch email + LinkedIn campaigns, manage conversations. JSON output, agent-native.
 * [Orion](https://github.com/GoPlasmatic/Orion) - Declarative services runtime; build REST/Kafka services as JSON workflows without writing code.
 * [Phantombuster](https://phantombuster.com/) - Code free automations and data extraction.
+* [PostWharf](https://postwharf.com) - Social media publishing API: one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web app, a REST API, a CLI, a hosted MCP server or an n8n community node, with a delivery receipt for each network. Free plan available.
 * [Endtest](https://endtest.io/) - AI-powered end-to-end testing without writing code.
 * [Reflect](https://reflect.run/) - Automated regression tests without a line of code.
 * [Stackby](https://stackby.com/) - Automate workflows, build custom tools, collaborate with your team.
@@ -96,11 +114,14 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Upload-Post](https://www.upload-post.com) - Social media publishing API for posting and scheduling to TikTok, Instagram, YouTube, LinkedIn, X, and more. Integrates with Zapier, Make, and n8n, and has an MCP server. Free plan available.
 * [Agentic Workflow (AWFlow)](https://awflow.io) - AI-powered browser extension to automate web tasks, extract data, and run workflows directly in your browser.
 * [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
+* [looot](https://looot.ai) - Pay-per-call business data API for AI agents and automations: email and phone lookup, company enrichment, SERP and web scraping. Has an MCP server, REST API and an n8n node.
+* [Form Mailroom for Google Forms](https://addons.greatwork.company/forms-notify) - Email form responses to anyone, route them by answer, and send respondents a copy of their answers. No restricted permissions. Free trial, then $49 a year or $5.99 a month, shown up front.
 
 ## Educational
 
 * [Benian n8n Automation Catalog](https://benian-technologies.github.io/automation-templates/) - n8n workflow examples with setup guides and runnable walkthroughs using fictional data.
 * [Doc Willianms](https://www.youtube.com/channel/UCXv_CS0DaUVS25tFGkRALoA) - No Code tutorials.
+* [Internal Tool Blueprints](https://github.com/samclaassen/internal-tool-blueprints) - Free specs for 37 internal business tools, such as a CRM or help desk, to build with AI app builders like Lovable or Replit; 28 have been build-tested.
 * [Markerpad](https://www.makerpad.co/) - Join thousands learning to build software. No coding required.
 * [TutorialSearch](https://tutorialsearch.io/browse/web-development) - Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
 
@@ -134,6 +155,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 ## Infrastructure
 
 * [harpoon](https://www.harpoon.io/) - Deploy software with No Code Kubernetes.
+* [Light Cloud](https://light-cloud.com) - Deploy static sites, containers and APIs from GitHub, GitLab or Bitbucket without configuring servers. Free plan available.
 
 ## Marketing
 
@@ -145,6 +167,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [PageStrike](https://pagestrike.com) - AI landing page builder for marketing campaigns. Generates copy, photos, and lead capture form in 2 minutes. Native COD, 0% commission, 10+ languages including Arabic RTL.
 * [Place Card Maker](https://placecard.us) - A fast, easy and free printable place card maker,Design beautiful place cards in minutes with our free, user-friendly maker. Choose from 100+ customizable place cards templates, including options for meal choices. Perfect for weddings, holidays, and special events. Compatible with Microsoft Word for easy editing and printing.  No coding required
 * [Stripo](https://stripo.email) - No-code email design platform with 1,690+ templates and export to 90+ ESPs.
+* [Publora](https://publora.com) - Schedule and publish social media posts to 10 networks from a calendar, REST API or MCP server. Integrates with Zapier and n8n. Free plan available.
 
 ## Online database creator apps
 
@@ -162,7 +185,10 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Retool](https://retool.com/) - Retool cuts the time it takes to build internal tools in half so you can focus on your customers.
 * [RootCX](https://rootcx.com/) - One place for every internal app and AI agent. Shared database, SSO, RBAC, audit logs, and integrations.
 * [Rows](https://rows.com/) - The spreadsheet with superpowers.
+* [Sajel](https://sajel.om/) - No-code work platform for building boards, records, views, forms, apps and automations, with English and Arabic interfaces.
 * [Supabase](https://supabase.com/) - The Open SourceFirebase Alternative.
+* [Ulabase](https://ulabase.com/) - Managed MongoDB backend with a console for collections and permissions, user sign-up and login, files, and REST, GraphQL and MCP APIs.
+* [Teable](https://teable.ai/) - PostgreSQL-backed collaborative database with a spreadsheet interface, forms, multiple views, and a self-hosted community edition.
 
 ## Visual programming
 
@@ -173,6 +199,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Appsmith](https://www.appsmith.com/) - A powerful open source framework to build internal tools.
 * [Appwrite](https://appwrite.io/) - Secure Open-Source Backend Server for Web, Mobile & Flutter Developers.
 * [AWS Application Composer](https://aws.amazon.com/application-composer/) - Visually design and build serverless applications quickly.
+* [Base Screen](https://github.com/translateServers/base-screen) - Embeddable, cross-framework visualization designer and runtime built on Web Components.
 * [Bildr](https://www.bildr.com) - Open-ended, extensible, collaboration-focused website and web app builder.
 * [Boundlesslabs](https://www.boundlesslabs.com/) - Boundless lets you build the web site of your dreams. No code required.
 * [bubble](https://bubble.io/) - A code-free programming language that lets you build and host web applications without engineers.
@@ -183,6 +210,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Dynaboard](https://dynaboard.com) - Build production-ready low-code web apps in 60 seconds using AI.
 * [Figment.so](https://figment.so/) - Publish Figma designs as websites through a Figma plugin.
 * [Heyflow](https://heyflow.app/) - Build interactive flows.
+* [Genaya Websites](https://www.genaya.com/products/websites) - AI website builder for service businesses: describe the business and get a site wired to its services, booking page and lead forms. Part of Genaya. Paid, with a 14-day free trial.
 * [Glide](https://www.glideapps.com/) - Create an app from a Google Sheet in five minutes, for free.
 * [Growform](https://www.growform.co/) - The Multi Step Form Builder that Gets You More Leads.
 * [FlutterFlow](https://www.flutterflow.io) - Build applications faster than ever.
@@ -196,7 +224,6 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Lowcoder](https://lowcoder.cloud/) - A low-code platform that allows users to build custom software applications with minimal coding
 * [Mendix](https://www.mendix.com/) - Accelerate enterprise app development.
 * [Naratake](https://naratake.com/en) - Drag-and-drop website builder for local businesses with 40 industry starting points, 111 components and 15 design styles. Publishes a real Next.js app with full source-code export.
-* [Oaysus](https://github.com/oaysus/cli) - Visual page builder for developer-built components. Build React, Vue, or Svelte components and push with one CLI command.
 * [Observable](https://observablehq.com/) - Push the limits of data visualization.
 * [Outsystems](https://www.outsystems.com/) - Build Applications Fast, Right, and for the Future.
 * [Plasmic](https://www.plasmic.app/) - The visual builder for your tech stack.
