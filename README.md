@@ -192,6 +192,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Appsmith](https://www.appsmith.com/) - A powerful open source framework to build internal tools.
 * [Appwrite](https://appwrite.io/) - Secure Open-Source Backend Server for Web, Mobile & Flutter Developers.
 * [AWS Application Composer](https://aws.amazon.com/application-composer/) - Visually design and build serverless applications quickly.
+* [Base Screen](https://github.com/translateServers/base-screen) - Embeddable, cross-framework visualization designer and runtime built on Web Components.
 * [Bildr](https://www.bildr.com) - Open-ended, extensible, collaboration-focused website and web app builder.
 * [Boundlesslabs](https://www.boundlesslabs.com/) - Boundless lets you build the web site of your dreams. No code required.
 * [bubble](https://bubble.io/) - A code-free programming language that lets you build and host web applications without engineers.
