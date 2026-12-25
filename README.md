@@ -154,6 +154,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 
 ## Infrastructure
 
+* [BrewPage](https://brewpage.app) - Hosts HTML pages and small static sites, including ones made by AI assistants, and saves what visitors enter in forms, polls and sign-up sheets, with no backend to run. Free, no signup needed. Temporary hosting: every page has an expiry date.
 * [harpoon](https://www.harpoon.io/) - Deploy software with No Code Kubernetes.
 * [Light Cloud](https://light-cloud.com) - Deploy static sites, containers and APIs from GitHub, GitLab or Bitbucket without configuring servers. Free plan available.
 
