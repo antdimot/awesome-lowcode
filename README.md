@@ -116,6 +116,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
 * [looot](https://looot.ai) - Pay-per-call business data API for AI agents and automations: email and phone lookup, company enrichment, SERP and web scraping. Has an MCP server, REST API and an n8n node.
 * [Form Mailroom for Google Forms](https://addons.greatwork.company/forms-notify) - Email form responses to anyone, route them by answer, and send respondents a copy of their answers. No restricted permissions. Free trial, then $49 a year or $5.99 a month, shown up front.
+* [Workflow Keeper](https://traqxsoftware.com/pipedream-workflows-shutdown) - Free browser checker by TRAQX Software for Pipedream Workflows exports: lists the logins, secrets and parts to rebuild for each workflow, and converts one workflow to Node. The export isn't uploaded. Not connected with Pipedream.
 
 ## Educational
 
@@ -144,7 +145,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [n8n.io](https://n8n.io/) - Extendable workflow automation.
 * [Node-RED](https://nodered.org/) - A programming tool for wiring together hardware devices, APIs and online services in new and interesting ways.
 * [Parabola](https://parabola.io/) - Hand off your routine data tasks by describing them in Parabola. Build once, reuse infinitely.
-* [Pipedream](https://pipedream.com/) - Connect APIs, remarkably fast with no code. And with code-level control when you need it.
+* [Pipedream](https://pipedream.com/) - Connect API, MCP servers and API proxy for adding integrations to your product. Its Workflows builder closed in December 2026; exports stay available until April 30, 2027.
 * [Rudderstack](https://www.rudderstack.com/) - RudderStack makes it easy to collect and send customer data to the tools and teams that need it.
 * [Runnable](https://getrunnable.com/) - A low-code framework for building user-facing internal workflows.
 * [Stately](https://stately.ai/) - The ideal state of visual application logic.
