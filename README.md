@@ -86,6 +86,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 ## Automation
 
 * [airtable-to-google-sheets](https://github.com/viewcourier/airtable-to-google-sheets) - Google Apps Script that syncs an Airtable table or view into a Google Sheet on an hourly or daily schedule. Free, open source (MIT).
+* [Apify n8n Automation Templates](https://github.com/kentsmallt/apify-n8n-templates) - Five free, MIT-licensed n8n workflows that call public Apify Actors for email list hygiene, Shopify store pricing, website tech and contact extraction, AI readiness audits and MCP config security checks, and split the results into two output branches.
 * [Appian](https://www.appian.com/) - Discover the power of low-code automation.
 * [Automate.io](https://automate.io) - Connect your cloud apps.
 * [Axiom](https://axiom.ai/) - Browser automation. Quickly, without code.
