@@ -59,6 +59,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs covering phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 * [Noogata](https://noogata.com/) - AI platform gives companies the impact of data science without the burden of development or the limitations of out-of-the-box solutions.
 * [Oinone](https://github.com/oinone/oinone-pamirs) - AI-native, 100% metadata/model-driven low-code framework where AI and developers share one metadata model. Built for complex enterprise scenarios, self-hostable. Open source (Java+TS, AGPL-3.0).
+* [OmniBuild Better](https://omnibuildbetter.com/) - Build a React web app from a written description, preview changes in chat, and download the editable source.
 * [OpenCreator](https://opencreator.ai/) - All-in-one AI workspace for creating product visuals (images and videos) with node-based workflow automation and batch generation.
 * [PeerMake](https://peermake.app) - Builds, tests in a real browser and hosts web apps from a plain description or a coding agent connected over MCP, with a private SQL database per app.
 * [Pinegen AI](https://www.pinegen.ai/) - Generate, fix, and backtest compiler-validated Pine Script v6 strategies for TradingView using AI. Free to start, no coding needed.
