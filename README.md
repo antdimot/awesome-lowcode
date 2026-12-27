@@ -248,6 +248,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Wized](https://www.wized.io) - Rapidly build real web applications without coding.
 * [Tabbled](https://tabbled.org) - Self-hosted low-code platform for business applications like CRM, ERP, WMS, etc.
 * [BuzzBlender Kiosk Editor](https://kiosk.buzzblender.com/) - No-code kiosk interface builder for creating button-based experiences with video, images and text, with preview and standalone HTML export.
+* [AgencyX](https://agencyx.dev) - No-code website builder for small businesses, edited by clicking, with a built-in AI assistant or from an AI agent over MCP. Hosting, blog and forms included. Free plan available.
 
 ## Misc
 
