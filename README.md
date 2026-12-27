@@ -156,6 +156,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 
 * [harpoon](https://www.harpoon.io/) - Deploy software with No Code Kubernetes.
 * [Light Cloud](https://light-cloud.com) - Deploy static sites, containers and APIs from GitHub, GitLab or Bitbucket without configuring servers. Free plan available.
+* [TeamOnly](https://teamonly.dev/) - Hosting for internal tools built with AI coding tools like Claude Code and Cursor. Each app runs behind the company login with its own database and file storage. Free plan for one app and up to 5 people.
 
 ## Marketing
 
