@@ -65,6 +65,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Pineify](https://pineify.app) - AI-assisted visual editor for building TradingView indicators, strategies, and screeners and exporting Pine Script v6 without manual coding.
 * [Playcode](https://playcode.io/ai-website-builder) - AI website and app builder that creates and hosts web apps from text prompts.
 * [PolyDraft](https://polydraft.ai) - AI website builder that researches, writes and builds a complete site from a business brief.
+* [Quevvy AI](https://ai.quevvy.com) - Conversation-assisted website builder with live preview; continue in Quevvy Canvas or Publish. Permanent free plan on quevvy.com with metered AI quotas.
 * [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
 * [RapidMiner](https://rapidminer.com/products/studio/) - Comprehensive data science platform with visual workflow design and full automation.
 * [Rebyte](https://rebyte.ai/) - Low-code AI employee platform for configuring agents with prompts, MCP tools, permissions, APIs, and shareable Sites/Blocks.
@@ -230,6 +231,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Potion](https://www.potion.so/) - Create custom websites in minutes. All on [Notion](https://www.notion.so/).
 * [Power Apps](https://powerapps.microsoft.com) - Create the high productivity apps you need for your business with an advanced set of tools.
 * [Quarkly](https://quarkly.io) - Design tool for creating websites and web apps.
+* [Quevvy Canvas](https://quevvy.com/canvas) - Visual site editor (pages, components, styles) with publish flows to Quevvy-hosted URLs; free plan Publish quotas on quevvy.com/pricing.
 * [Quickbase](https://www.quickbase.com) - Application development platform that unites business and IT teams.
 * [REI3](https://rei3.de/en/home) - The free and open low code platform for your business
 * [Rierino](https://rierino.com/) - Low-code backend microservice and AI agent development platform.
