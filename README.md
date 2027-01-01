@@ -52,6 +52,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [Kavela](https://kavela.ai/mcp) - Build and host live web apps from your AI: auth, database, agents, schedules, payments, WhatsApp.
 * [Kliv](https://kliv.dev/) - AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in. Free plan available.
 * [Knime](https://www.knime.com/knime-analytics-platform) - Creating Data Science.
+* [Krate](https://krate.tech) - Describe an app in the browser, or ask Claude for one, and share it as a single file that opens from a link and runs natively on macOS, Windows and Linux. Open-source runtime (Rust, MIT or Apache-2.0).
 * [Krut AI](https://krut.ai) - Turn a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain.
 * [Landing AI](https://landing.ai/) - Building computer vision systems in minutes via natural prompting interactions.
 * [Layerwise](https://layerwise.app) - Desktop app for building, previewing, and publishing full-stack web apps with AI, with local source files and built-in database, authentication, and hosting.
