@@ -34,6 +34,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 * [AutoGen](https://github.com/microsoft/autogen) - AutoGen is a framework that enables the development of LLM applications using multiple agents that can converse with each other to solve tasks.
 * [Blink.new](https://blink.new) - AI app builder that turns prompts into full-stack web apps and native iOS/Android apps, with built-in database, auth, storage and hosting. Free plan available.
 * [Cliprun](https://cliprun.com/) - Create and schedule AI-generated Python scripts with one click.
+* [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Open-source (MIT) native Rust workspace for OpenCode V2 with parallel Git worktrees, autonomous Missions, and paired HTTPS remote control.
 * [Dataiku](https://www.dataiku.com/product/key-capabilities/machine-learning) - Build advanced machine learning models using the latest techniques.
 * [DataRobot](https://www.datarobot.com/platform/visual-ai/) - DataRobot Automated Machine Learning with Visual AI.
 * [Erupt](https://github.com/erupts/erupt) - Annotation-driven Java/Spring Boot admin framework and AI harness. One annotated JPA entity becomes a full admin page with RBAC, Excel import/export and OpenAPI; ships 50+ LLM providers, MCP-native tools and A2A agents configurable from the admin UI. Self-hostable, open source (Java, Apache-2.0).
